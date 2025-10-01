@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav id="navbar">
+            <a href="#" class="logo">MyBrand</a>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <h1>Crafting Digital Experiences</h1>
+                <p>We build beautiful, modern, and responsive websites for your business.</p>
+                <a href="#contact" class="cta-button">Get Started</a>
+            </div>
+        </section>
+
+        <section id="features" class="content-section features-section">
+            <h2>Core Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Responsive Design">
+                    <h3>Responsive Design</h3>
+                    <p>Our designs adapt seamlessly to any device size, from desktops to smartphones.</p>
+                </div>
+                <div class="feature-card">
+                    <img src="https://media.istockphoto.com/id/1373109656/photo/fast-delivery-packet-or-parcel-concept-rocket-with-cardpoard-box.jpg?s=1024x1024&w=is&k=20&c=PHEoc2Vct9PMah-3MbY86PNmzmJC4mINcj8g0zC9Yro=" alt="High Performance">
+                    <h3>High Performance</h3>
+                    <p>We optimize every detail to ensure your site loads quickly and runs smoothly.</p>
+                </div>
+                <div class="feature-card">
+                    <img src="https://media.istockphoto.com/id/176715305/photo/a-word-web-surrounding-the-topic-of-seo.jpg?s=1024x1024&w=is&k=20&c=VhT4jwPmJZBuCj0Gguj4fSCtQ_uB3aEgjCcBXiEn_KA=" alt="SEO Optimized">
+                    <h3>SEO Optimized</h3>
+                    <p>Built with best practices to help you rank higher on search engines.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="content-section gallery-section">
+            <h2>Our Work</h2>
+            <div class="gallery-container">
+                <img src="https://images.unsplash.com/photo-1649442746245-f51f4b76963f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cHJvamVjdHMlMjB3ZWJzaXRlfGVufDB8fDB8fHww" alt="Project 1">
+                <img src="https://images.unsplash.com/photo-1642132652860-471b4228023e?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8cHJvamVjdHMlMjB3ZWJzaXRlfGVufDB8fDB8fHww" alt="Project 2">
+                <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?q=80&w=2070&auto=format&fit=crop" alt="Project 3">
+                <img src="https://images.unsplash.com/photo-1642132652806-8aa09801c2ab?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fHByb2plY3RzJTIwd2Vic2l0ZXxlbnwwfHwwfHx8MA%3D%3D" alt="Project 4">
+            </div>
+        </section>
+
+        <section id="contact" class="content-section contact-section">
+            <h2>Get in Touch</h2>
+            <p>Ready to start your project? We'd love to hear from you.</p>
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message"></textarea>
+                <button type="submit" class="cta-button">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

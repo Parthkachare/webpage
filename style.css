@@ -1,0 +1,255 @@
+/* style.css */
+
+/* --- GLOBAL STYLES & FONT IMPORT --- */
+:root {
+    --primary-color: #007bff; /* A nice blue for accents */
+    --secondary-color: #343a40; /* Dark gray for text */
+    --light-color: #f4f4f4; /* Light gray for backgrounds */
+    --dark-color: #333; /* Darker gray for key elements */
+    --link-hover-color: #0056b3; /* Darker blue for hover state */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    background-color: var(--light-color);
+    color: var(--dark-color);
+    /* This ensures the page is long enough to demonstrate the scroll effect */
+    height: 300vh;
+}
+
+/* --- FIXED NAVIGATION BAR --- */
+.main-header {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    transition: background-color 0.4s ease-in-out, box-shadow 0.4s ease-in-out;
+}
+
+#navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2rem;
+    background-color: transparent;
+}
+
+/* Scrolled state: changes the background and text color of the nav bar */
+#navbar.scrolled {
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#navbar.scrolled .logo,
+#navbar.scrolled .nav-links a {
+    color: var(--dark-color);
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #fff; /* White for default state on hero */
+    text-decoration: none;
+    transition: color 0.4s ease-in-out;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    color: #fff; /* White for default state on hero */
+    text-decoration: none;
+    font-weight: 700;
+    transition: color 0.3s ease-in-out;
+}
+
+/* Hover effect for all nav links */
+.nav-links a:hover {
+    color: var(--primary-color);
+}
+
+#navbar.scrolled .nav-links a:hover {
+    color: var(--link-hover-color);
+}
+
+/* --- MAIN SECTIONS --- */
+/* Common styles for all content sections */
+.content-section {
+    padding: 6rem 2rem;
+    text-align: center;
+}
+
+.content-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: var(--secondary-color);
+}
+
+/* Hero Section (First Section) with Background Image */
+.hero-section {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* --- ADDED BACKGROUND IMAGE HERE --- */
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+                url('https://plus.unsplash.com/premium_photo-1682124913238-cfa67835625d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8aGVybyUyMHNlY3Rpb24lMjBiYWNrZ3JvdW5kfGVufDB8fDB8fHww') no-repeat center center/cover;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Adds a subtle shadow for contrast */
+}
+
+.hero-content {
+    max-width: 900px;
+    padding-top: 80px; /* Add padding to account for the fixed nav bar */
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    background-color: #fff;
+    color: var(--primary-color);
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: var(--link-hover-color);
+    color: #fff;
+}
+
+/* Features Section (using Flexbox) */
+.features-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.feature-card {
+    flex: 1 1 300px; /* Allows cards to grow but maintain a minimum width */
+    background: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+}
+
+.feature-card img {
+    margin-bottom: 1rem;
+    max-width: 150px; /* Keep feature icons/images smaller */
+    height: auto;
+    border-radius: 5px; /* Slight round for feature images */
+}
+
+/* Gallery Section (using CSS Grid) */
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.gallery-container img {
+    width: 100%;
+    height: 200px; /* Fixed height for gallery images */
+    object-fit: cover; /* Ensures images fill the space without distortion */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.gallery-container img:hover {
+    transform: scale(1.05);
+}
+
+/* Contact Section */
+.contact-section {
+    background-color: var(--secondary-color);
+    color: #fff;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 600px;
+    margin: auto;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 0.8rem;
+    border: none;
+    border-radius: 5px;
+    font-family: inherit;
+    color: var(--dark-color);
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+/* --- MEDIA QUERIES FOR RESPONSIVENESS --- */
+@media (max-width: 768px) {
+    #navbar {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .nav-links {
+        margin-top: 1rem;
+        justify-content: center;
+    }
+
+    .nav-links li {
+        margin: 0 10px;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .content-section h2 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-links {
+        flex-wrap: wrap;
+    }
+    
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+}
